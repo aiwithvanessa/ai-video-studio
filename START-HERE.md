@@ -19,7 +19,7 @@ Keep this studio folder open as the active Codex project with workspace-write ac
 
 ## What you do after bootstrap
 
-First, the agent asks whether you have a website or brand materials—or want simple defaults. No display-name, audience or tone questionnaire is required.
+First, the agent asks whether you have a website or brand materials for visual styling—colours, typography and logos—or want simple defaults. Website marketing text does not determine your video topics, audience or tone unless you ask for that. No display-name, audience or tone questionnaire is required.
 
 Next, a separate question invites you to attach 1–3 videos whose editing style you like. Tell the agent what you like, or ask it to help identify the style. References are optional. Where this conversation exposes readable original files, attach them here; otherwise provide a full local path and the agent imports them. Files from another chat are not automatically accessible.
 

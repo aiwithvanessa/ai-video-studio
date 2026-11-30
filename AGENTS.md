@@ -39,3 +39,5 @@ Captioned speech edits use `studio prepare-speech <id> --language en --setup tru
 Before draft/export, follow the enforced take-review procedure in the skill take-cleanup reference. Repeated-passage warnings and requested cleanup require a current full retained-transcript review via studio take-review; never silently render uncut fallback.
 
 For video quality, follow the editing reference: source-timeline cuts, explicit CRF16 export, source-resolution/zoom warnings, HDR gate and honest image/audio comparisons. Never claim lossless MP4 or restored detail.
+
+Website references in onboarding supply visual-brand evidence only by default (colours/typography/authorized logos), not inferred audience, tone, messaging or video topics. Use neutral preview text unless content was explicitly supplied. Preserve current answers; follow onboarding.md for opt-in business research.

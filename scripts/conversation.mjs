@@ -2,10 +2,10 @@
 export function nextConversationStep(state,project){
  if(!state.setup.complete)return {stage:'setup',action:'Run setup checks and resume missing prerequisites; no branding questionnaire yet.'};
  if(state.brand.status!=='complete'||state.style?.status!=='complete'){
-  if(!state.onboarding?.materials)return {stage:'materials',question:'Do you have a website or brand materials you’d like me to use? Share a link or attach files here, or say “use simple defaults.”'};
+  if(!state.onboarding?.materials)return {stage:'materials',websiteUse:'visual-brand-only',question:'Do you have a website or brand materials for the visual style—colours, fonts or logos? Share a link or attach files here, or say “use simple defaults.”'};
   const choice=state.onboarding?.references??state.style?.plan?.referencesChoice;
   if(!choice)return {stage:'references',question:'Attach 1–3 videos whose editing style you like. Tell me what you like—or I can help identify it. You can also say “skip references.”',acceptsAttachments:true};
-  if(!state.style?.plan)return {stage:'style',action:'Analyze supplied references or prepare default direction, then show a representative motion preview. Do not ask for display name/audience/tone.'};
+  if(!state.style?.plan)return {stage:'style',action:'Use websites as visual-brand-only evidence: colours, typography and supplied/authorized logos. Do not infer audience, tone, business messaging or video topics from site copy. Analyze supplied editing references or prepare a neutral motion preview. Do not ask for display name/audience/tone.'};
   return {stage:'style-review',action:'Show the current motion preview, accept changes and request style approval. After approval immediately ask for the first clip.'};
  }
  const id=state.activeVideo,video=project.videos[id],record=state.videos[id];
