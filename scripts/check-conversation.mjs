@@ -17,7 +17,7 @@ mkdirSync(resolve(root,'docs/briefs'),{recursive:true});cpSync('docs/briefs/TEMP
 try{
  process.chdir(root);ensureVideo(root,s,'first-video');const source='videos/first-video/footage/fixture.mp4';writeFileSync(resolve('public',source),'fixture bytes');
  p.videos['first-video']={id:'first-video',source,sourceSha256:fileHash(resolve('public',source)),width:360,height:640,fps:30,durationFrames:90,inSeconds:0,title:'',effects:[],graphics:[],sounds:[],captions:false,words:[]};writeProject(p);saveState(root,s);
- assert.equal(nextConversationStep(s,p).stage,'edit-brief');
+ assert.equal(nextConversationStep(s,p).stage,'edit-brief');assert.equal(nextConversationStep(s,p).suggestedAnswers[0],'Use my approved style');assert(/style we just approved/.test(nextConversationStep(s,p).question));
  await assert.rejects(()=>renderVideo('first-video'),/Before the first draft/);
  const answer={instructions:'Use sensible defaults; keep voice clear.',hook:'A better opening',targetSeconds:3};writeFileSync('answer.json',JSON.stringify(answer));
  await runEditor('brief',['first-video','--file','answer.json']);const saved=loadState(root);assert.deepEqual(saved.videos['first-video'].editBrief,answer);assert.deepEqual(saved.brand,s.brand);

@@ -74,7 +74,7 @@ export function assertExportApproval(project,state,video){
 }
 export async function renderVideo(id,{draft=true}={}){
  const p=readProject(),s=loadState(process.cwd()),v=p.videos[id];if(!v)throw Error('Unknown video');validateVideo(v);
- if(draft&&s.videos[id]?.requiresEditBrief&&!s.videos[id]?.editBrief)throw Error('Before the first draft, ask for an optional opening hook, target length and editing instructions (or sensible defaults), then save studio brief. Do not ask again if conversation already contains the answer.');
+ if(draft&&s.videos[id]?.requiresEditBrief&&!s.videos[id]?.editBrief)throw Error('Before the first draft, offer Use my approved style or extra instructions, then save studio brief-from-style or studio brief. Do not ask again if conversation already contains the answer.');
  if(!draft)assertExportApproval(p,s,v);
  if(v.captions){if(!v.transcriptFile)throw Error('Captioned drafts require a bound acoustic transcript; run prepare-speech');const transcript=JSON.parse(readFileSync(localAsset(v.transcriptFile,`videos/${v.id}`),'utf8'));requireAlignedSpeech(transcript,v.durationFrames/v.fps);}
  const {requireTakeReview}=await import('./take-review.mjs');requireTakeReview(v,s);
@@ -110,6 +110,7 @@ async function preview(composition){
 }
 export async function runEditor(command,args){
  const o=options(args),p=readProject(),s=loadState(process.cwd()),id=o._[0]??s.activeVideo;
+ if(command==='brief-from-style'){const {useApprovedStyle}=await import('./style-brief.mjs');useApprovedStyle(id);return;}
  if(command==='take-review'){const {takeReview}=await import('./take-review.mjs');takeReview(id,o.file);return;}
  if(command==='prepare-render-source'){const {prepareRenderSource}=await import('./prepare-render-source.mjs');prepareRenderSource(id);return;}
  if(command==='sounds'){const catalogue=JSON.parse(readFileSync('public/audio/starter-pack/catalogue.json','utf8'));console.table(catalogue.assets.map(a=>({...selectBundledSound(a.filename),creator:a.creator,intendedUse:a.intendedUse,licence:a.licence})));console.log('Bundled locally; no download/cataloguing required. Optional cues only; gain is a starting suggestion, not a finished speech mix.');return;}

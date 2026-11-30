@@ -25,7 +25,7 @@ Next, a separate question invites you to attach 1–3 videos whose editing style
 
 After analyzing the references, the agent aims to closely match their text/caption styling, placement and layout using your brand choices. It shows a representative motion preview and clearly identifies font/motion approximations. Request changes naturally. Once you approve it, the agent immediately asks you to attach the first video you want edited. You do not organize folders or supply a filename before attaching.
 
-Before rendering the first draft, one short question box asks what you want: an optional opening on-screen hook, target length and any editing instructions. Write naturally or choose sensible defaults. If you already gave these instructions, the agent saves them without asking again. It manages the brief and editing commands internally. The host may use a chat question when no question-box tool is available.
+After you upload footage, choose **Use my approved style** to reuse the style just created from your references. Or add an opening hook, target length or other instructions. A script is optional. If you already gave instructions, the agent uses them without asking again, manages the brief and prepares the draft.
 
 For an uncut recording, say “remove the bad takes and false starts.” The agent inspects the full recording, selects takes and produces a reviewable captioned edit with a removal summary. Original media is retained, uncertain choices are flagged and you can ask to put material back.
 

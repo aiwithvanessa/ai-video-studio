@@ -40,3 +40,5 @@ Inspect matching original/export frames (clear of overlays) and source-mapped
 audio around joins; metadata/bitrate alone does not prove visual/listening quality.
 A 320x568 input stays low-detail even if enlarged to1080p. Offer the original
 camera file when available; missing higher-resolution media does not block a draft.
+
+After footage import, offer **Use my approved style** or additional instructions, not an unexplained waiting message. `studio brief-from-style <id>` persists that actual user choice and inherits caption defaults from the current approved style. It does not itself transcribe, cut, build graphics or render; continue the existing edit workflow. Preserve previous instructions.

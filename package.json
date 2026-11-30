@@ -27,7 +27,8 @@
     "check:speech-quality": "node scripts/check-speech-quality.mjs",
     "check:release": "node scripts/check-release.mjs",
     "check:takes": "node scripts/check-take-review.mjs",
-    "check:quality": "node scripts/check-render-quality.mjs"
+    "check:quality": "node scripts/check-render-quality.mjs",
+    "check:style-brief": "node scripts/check-style-brief.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.542",

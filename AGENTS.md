@@ -41,3 +41,5 @@ Before draft/export, follow the enforced take-review procedure in the skill take
 For video quality, follow the editing reference: source-timeline cuts, explicit CRF16 export, source-resolution/zoom warnings, HDR gate and honest image/audio comparisons. Never claim lossless MP4 or restored detail.
 
 Website references in onboarding supply visual-brand evidence only by default (colours/typography/authorized logos), not inferred audience, tone, messaging or video topics. Use neutral preview text unless content was explicitly supplied. Preserve current answers; follow onboarding.md for opt-in business research.
+
+After footage intake, explicitly offer Use my approved style (the style just created from references) or extra edit instructions. Save the actual selection with studio brief-from-style, then implement/check/render; do not end with an unexplained waiting-for-preferences message or ask for the same style again.
